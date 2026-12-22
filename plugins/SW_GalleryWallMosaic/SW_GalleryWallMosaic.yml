@@ -1,4 +1,4 @@
-name: SW_GalleryWallMosaic-dev
+name: SW_GalleryWallMosaic
 description: Changes galleries wall view to a mosaic layout
 version: 2.0.0
 settings:

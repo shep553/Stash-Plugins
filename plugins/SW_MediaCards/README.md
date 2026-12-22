@@ -1,4 +1,4 @@
-# SW_MediaCards-dev
+# SW_MediaCards
 
 Stash UI plugin for card layout.
 

@@ -1,4 +1,4 @@
-name: SW_MaskDescription-dev
+name: SW_MaskDescription
 description: Masks, and on hover smoothly expands scene/gallery detail page descriptions that exceed an adjustable line number.
 version: 2.0.0
 ui:

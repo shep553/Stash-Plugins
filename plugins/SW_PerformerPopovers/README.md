@@ -1,4 +1,4 @@
-# SW_Performer Popovers-dev
+# SW_Performer Popovers
 
 Restyles the performer rows in card hover popovers as circular portraits, and reuses
 that look elsewhere: an in-page crop editor on the performer page, a replacement
@@ -14,7 +14,7 @@ performer grid on scene/gallery/image pages, and a small performer row on scene 
   with the name as a tooltip-style label underneath.
 - The rating-colored gradient shows behind the image (visible on letterboxed images).
 
-![popup](https://raw.githubusercontent.com/shep553/Stash-Plugins-dev/refs/heads/main/screenshots/popup.png)
+![popup](https://raw.githubusercontent.com/shep553/Stash-Plugins/refs/heads/main/screenshots/popup.png)
 
 ### Per-performer crops
 - Defaults: focal point 50% / 2%, zoom 2.5. Top-rated performers
@@ -31,7 +31,7 @@ performer grid on scene/gallery/image pages, and a small performer row on scene 
   performer name opens the editor instead, and the header layout is rearranged
   (preview circle beside the name, action buttons top right).
 
-![crop editor](https://raw.githubusercontent.com/shep553/Stash-Plugins-dev/refs/heads/main/screenshots/crop%20editor.png)
+![crop editor](https://raw.githubusercontent.com/shep553/Stash-Plugins/refs/heads/main/screenshots/crop%20editor.png)
 
 ### Detail pages (scene, gallery, image)
 - With *Replace performer cards* on, the performer cards are replaced by the
