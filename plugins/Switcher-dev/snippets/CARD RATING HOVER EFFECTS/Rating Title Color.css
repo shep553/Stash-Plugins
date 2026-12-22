@@ -1,0 +1,8 @@
+.group-card:has(.rating-banner):hover .card-section-title .TruncatedText,
+.scene-card:has(.rating-banner):hover .card-section-title .TruncatedText,
+.performer-card:has(.rating-banner):hover .card-section-title .TruncatedText,
+.studio-card:has(.rating-banner):hover .card-section-title .TruncatedText,
+.gallery-card:has(.rating-banner):hover .card-section-title .TruncatedText,
+.image-card:has(.rating-banner):hover .card-section-title .TruncatedText {
+	color: var(--rating-text-color)
+}
